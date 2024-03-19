@@ -19,13 +19,37 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 2.2 Instrução do problema
 
+|O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
+|----------------|----------------------------------------------------------------------------|
+|**que afeta**|
+|**cujo impacto é**|
+|**e uma boa solução seria**|
+
 # 2.3 Instrução de posição do produto
+
+|Para |  o corpo docente e responsáveis|
+|----|------------------------------|
+|que|
+|o(a)|
+|que|
+|diferente do|
+|nosso produto|
 
 ## 3 Descrições da parte interessada e do usuário
 
 # 3.1 Resumo da parte interessada
 
+|Nome|Descrição|Responsabilidade|
+|----|---------|----------------|
+|Equipe de desenvolvimento|
+|Equipe de Gestão de Projeto|
+|Clientes|
+
 # 3.2 Principais necessidades da parte interessada
+|Necessidade	|Prioridade	|Interesses|	Solução atual|	Solução proposta|
+|---------------|---------------|----------|-----------------|------------------|
+|Gerir a vida acadêmica dos aluno.|Alta|
+|Notificar os responsáveis.|Alta|
 
 ## 4 Visão geral do produto
 
