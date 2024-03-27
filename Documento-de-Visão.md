@@ -2,18 +2,18 @@
 ## 1.1 Propósito
 Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
 ## 1.2 Escopo
-Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da diretoria referente a vida acadêmica dos alunos da escola Centro de Ensino Médio 01 do Gama.
+O projeto de controle de chaves para uma instituição federal tem como objetivo principal garantir a segurança e organização no acesso aos diferentes ambientes e instalações da instituição.
 
-A direção busca uma solução em software para substituir um sistema previamente implementado, sendo que, deve possuir como característica fundamental a confiabilidade.
+A direção da instituição busca uma solução em software para substituir o modelo atual,feito manualmente, que porca trazer  segurança e confiabilidade.
 
-O software, a ser implementado, deve monitorar a presença e atividades escolares dos alunos mantendo os responsáveis informados.
-## 1.3 Visão geral
-Este documento descreve os detalhes sobre as características do software Escola X a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
+O software, a ser implementado, irá controlar a entrega e posse das chaves em cada setor com registro de entradas e saídas.
+
 
 ## 2. Posição
 # 2.1 Oportunidade de Negócios
 
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
+
+A oportunidade de negócios surge com a necessidade de modernização do controle de chaves de uma instituição federal. Atualmente, o método utilizado para gerenciar a vida acadêmica dos docentes nas escolas públicas se mostra inadequado, devido ao controle precário e, em muitos casos, ineficiente na manutenção e comunicação dos dados necessários.
 
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 
