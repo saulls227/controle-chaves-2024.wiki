@@ -41,9 +41,9 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
-|Equipe de desenvolvimento|Estudantes da Universidade do Piauí da disciplina de MDS.	|Desenvolver e Implementar o software.|
-|Equipe de Gestão de Projeto|Estudantes da Universidade de Brasília da disciplina de GPP.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Clientes|Centro de Ensino Médio 01 do Gama.	|Disponibilizar informações sobre os alunos .|
+|Equipe de desenvolvimento|Estudantes da Universidade do Piauí da disciplina de APS.	|Desenvolver e Implementar o software.|
+|Equipe de Gestão de Projeto|Estudantes da Universidade do Piauí da disciplina de APS.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|Servidores e alunos| 	|Disponibilizar informações sobre a entrega das chaves .|
 
 # 3.2 Principais necessidades da parte interessada
 |Necessidade	|Prioridade	|Interesses|	Solução atual|	Solução proposta|
@@ -56,4 +56,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 # 4.1 Perspectiva do Produto
 
 
-O projeto de controle de chaves da instituição federal tem como objetivo principal aprimorar a gestão e segurança do acesso aos ambientes e objetos da instituição. Com a implementação deste projeto, será possível controlar de forma mais eficiente a distribuição, utilização e devolução de chaves, garantindo maior segurança e organização. O sistema de controle de chaves será baseado em um software que permitirá o cadastro e monitoramento das chaves, bem como a emissão de relatórios sobre a sua utilização.Com o projeto, espera-se reduzir perdas e roubos de chaves, facilitar o acesso dos funcionários aos espaços necessários para o desempenho de suas atividades, e proporcionar maior controle e transparência na gestão dos acessos. Dessa forma, a instituição federal poderá garantir um ambiente mais seguro, organizado e eficiente para todos os seus colaboradores e usuários.
+A Perspectiva de controle de chaves da instituição federal tem como objetivo principal aprimorar a gestão e segurança do acesso aos ambientes e objetos da instituição. Com a implementação deste projeto, será possível controlar de forma mais eficiente a distribuição, utilização e devolução de chaves, garantindo maior segurança e organização. O sistema de controle de chaves será baseado em um software que permitirá o cadastro e monitoramento das chaves, bem como a emissão de relatórios sobre a sua utilização.Com o projeto, espera-se reduzir perdas e roubos de chaves, facilitar o acesso dos funcionários aos espaços necessários para o desempenho de suas atividades, e proporcionar maior controle e transparência na gestão dos acessos. Dessa forma, a instituição federal poderá garantir um ambiente mais seguro, organizado e eficiente para todos os seus colaboradores e usuários.
