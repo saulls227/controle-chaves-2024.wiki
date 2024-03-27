@@ -54,4 +54,6 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 ## 4 Visão geral do produto
 
 # 4.1 Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de códigos de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, dessa forma os respectivos responsáveis receberão um SMS informando o horário de entrada ou saída do aluno. Cada responsável terá acesso ao histórico escolar do aluno, que fornecerá informações como: número de faltas, boletim escolar e advertências ou suspensões.
+
+
+O projeto de controle de chaves da instituição federal tem como objetivo principal aprimorar a gestão e segurança do acesso aos ambientes e objetos da instituição. Com a implementação deste projeto, será possível controlar de forma mais eficiente a distribuição, utilização e devolução de chaves, garantindo maior segurança e organização. O sistema de controle de chaves será baseado em um software que permitirá o cadastro e monitoramento das chaves, bem como a emissão de relatórios sobre a sua utilização.Com o projeto, espera-se reduzir perdas e roubos de chaves, facilitar o acesso dos funcionários aos espaços necessários para o desempenho de suas atividades, e proporcionar maior controle e transparência na gestão dos acessos. Dessa forma, a instituição federal poderá garantir um ambiente mais seguro, organizado e eficiente para todos os seus colaboradores e usuários.
