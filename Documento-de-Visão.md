@@ -21,19 +21,19 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 |O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
 |----------------|----------------------------------------------------------------------------|
-|**que afeta**|
-|**cujo impacto é**|
-|**e uma boa solução seria**|
+|**que afeta**|a diretoria, professores, alunos e responsáveis|
+|**cujo impacto é**|evasão escolar, falta de controle dos responsáveis e da direção|
+|**e uma boa solução seria**|um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.|
 
 # 2.3 Instrução de posição do produto
 
 |Para |  o corpo docente e responsáveis|
 |----|------------------------------|
-|que|
-|o(a)|
-|que|
-|diferente do|
-|nosso produto|
+|que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
+|o(a)|Escola X é uma aplicação web|
+|que|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
+|diferente do|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
+|nosso produto|é um alternativa gratuita e funcional para o problema existente.|
 
 ## 3 Descrições da parte interessada e do usuário
 
@@ -41,15 +41,15 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
-|Equipe de desenvolvimento|
-|Equipe de Gestão de Projeto|
-|Clientes|
+|Equipe de desenvolvimento|Estudantes da Universidade do Piauí da disciplina de MDS.	|Desenvolver e Implementar o software.|
+|Equipe de Gestão de Projeto|Estudantes da Universidade de Brasília da disciplina de GPP.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|Clientes|Centro de Ensino Médio 01 do Gama.	|Disponibilizar informações sobre os alunos .|
 
 # 3.2 Principais necessidades da parte interessada
 |Necessidade	|Prioridade	|Interesses|	Solução atual|	Solução proposta|
 |---------------|---------------|----------|-----------------|------------------|
-|Gerir a vida acadêmica dos aluno.|Alta|
-|Notificar os responsáveis.|Alta|
+|Gerir a vida acadêmica dos aluno.|Alta|Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas.|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
+|Notificar os responsáveis.|Alta|Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos|Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.	|Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
 
 ## 4 Visão geral do produto
 
