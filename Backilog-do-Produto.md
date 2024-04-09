@@ -1,2 +1,4 @@
 # História do usuário
-|Indentificador|História|Pontuação|
+|Identificador|História|Pontuação|
+|-------------|--------|---------|
+|US01|
