@@ -19,21 +19,21 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 2.2 Instrução do problema
 
-|O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
+|O problema seria|A dificuldade no controle é a localização das informações quanto à autorização da posse da chave e solicitar autorização a docentes. |
 |----------------|----------------------------------------------------------------------------|
-|**que afeta**|a diretoria, professores, alunos e responsáveis|
-|**cujo impacto é**|evasão escolar, falta de controle dos responsáveis e da direção|
-|**e uma boa solução seria**|um controle informatizado da vida acadêmica dos alunos com maior integração dos responsáveis.|
+|**que afeta**|A Diretoria, Docentes, Discentes e Rede Privada.|
+|**cujo impacto é**|Falha no sistema e na troca de  informação que são trafegadas na manipulação da posse da chave, falta de controle da Direção.|
+|**e uma boa solução seria**|Aplicação web.|
 
 # 2.3 Instrução de posição do produto
 
-|Para |  o corpo docente e responsáveis|
+|Para |  O corpo docente e a rede privada.|
 |----|------------------------------|
-|que|necessitam de uma ferramenta para o controle da vida acadêmica dos alunos|
-|o(a)|Escola X é uma aplicação web|
-|que|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis cientes e aumentando o controle da direção|
-|diferente do|método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos|
-|nosso produto|é um alternativa gratuita e funcional para o problema existente.|
+|que|Necessitam de uma ferramenta de swot para o controle e localização da posse da chave.|
+|o(a)|O Instituto Federal de Educação, Ciência e Tecnologia do Piauí, uma  aplicação web.|
+|que|Localiza a posse das chaves e responsáveis que são  Docentes e Discentes.|
+|diferente do|Método tradicional feito manualmente o sistema possibilita que evite erros de dados e perdas de  informação  acadêmica.|
+|nosso produto|É uma alternativa gratuita e funcional para o problema existente de perda de dados e informação da chave.|
 
 ## 3 Descrições da parte interessada e do usuário
 
@@ -41,9 +41,9 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 |Nome|Descrição|Responsabilidade|
 |----|---------|----------------|
-|Equipe de desenvolvimento|Estudantes da Universidade do Piauí da disciplina de APS.	|Desenvolver e Implementar o software.|
-|Equipe de Gestão de Projeto|Estudantes da Universidade do Piauí da disciplina de APS.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
-|Servidores e alunos| 	|Disponibilizar informações sobre a entrega das chaves .|
+|Equipe de desenvolvimento|Discentes do Instituto Federal de Educação, Ciência e Tecnologia do Piauí, campus  Angical.|Desenvolver e Implementar o software.|
+|Equipe de Gestão de Projeto|Alunos de informática 2024.|Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções.|
+|Clientes| Servidores e alunos |Disponibilizar informações sobre  a aplicação web. |
 
 # 3.2 Principais necessidades da parte interessada
 |Necessidade	|Prioridade	|Interesses|	Solução atual|	Solução proposta|
