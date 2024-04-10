@@ -48,8 +48,13 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 # 3.2 Principais necessidades da parte interessada
 |Necessidade	|Prioridade	|Interesses|	Solução atual|	Solução proposta|
 |---------------|---------------|----------|-----------------|------------------|
-|Identificar a posse da chave.|Alta|Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas.|Método manual e ineficiente, utilizando também o aplicativo Acadêmicos Total Pais e Filhos.|Exercer uma gerência mais eficiente da vida acadêmica dos alunos com o auxílio de um software com maior confiabilidade que o sistema anterior.|
-|Notificar os responsáveis.|Alta|Informar os responsáveis sobre entrada/saída e vida acadêmica dos alunos|Os responsáveis recebem um SMS sobre a entrada dos alunos, mas não possuem uma forma digital de acessar o histórico do alunos.	|Os responsáveis receberão um SMS informando a entrada e saída do aluno, além de uma plataforma web para acessar o histórico escolar do estudante.|
+|Identificar a posse da chave.|Alta|Alunos e servidores |Desenvolvimento de um sistema web. |APLICAÇÃO WEB|
+|Transferir posse de chaves, |alto|SERVIDORES|Localização a posse da chaves |Ver e verificar realmente com quem está na posse da chave.  Enviando uma notificação pata verificar. |
+|Autorizar entrega de chaves|alto|Alunos e servidores|
+|Validar autorização.|alto|SERVIDORES|
+|Identificar a posse da chave,|ALTO|SERVIDORES|
+|Solicitar Autorização, |BAIXO|ALUNOS|
+|Transferir posse de chaves (ALUNOS AUTORIZADOS).|BAIXO|SERVIDORES|
 
 ## 4 Visão geral do produto
 
