@@ -21,5 +21,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |Professor| O professor pode consultar dados dos alunos e gerar notificação.|
 |Secretário| O secretário pode registrar nota e consultar dados dos aluno.|
 
-TEMINA
+## 2.2 Descrições de Casos de Uso
+
+| | |
 
