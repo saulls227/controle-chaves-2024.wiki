@@ -15,9 +15,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 |Ator| Descrição|
 |-----|---------|
-|Vigilante| O ADM irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos.|
-|Usuário| O aluno irá registrar sua entrada e saída e poderá consultar seus dados.|
-|Servidor| O responsável pode consultar os dados do aluno e será notificado da sua entrada e saída.|
+|Vigilante| Ele ira cadastra e manter os dados do do usuário, ele poderá consultar os dados,fase cadastramento,liberação da posse da chave .|
+|Usuário| Ele pode registrar entrada e saída, Pode consultar seus dados, solicitar a chave.|
+|Servidor| Ele pode gerencia os dados dando a posse da chave, Transferi a posse da chave.|
 
 ## 2.2 Descrições de Casos de Uso
 
