@@ -25,7 +25,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 |------------|----------|
 | Tirar a posse da chave | Fase um registro de entrada e saída da chave com data e hora fazendo.  |
 | Manter Chaves "CRUD"|  Ele pode Create, Read, Update, Delete, e verifica com que esta a posse da chave |
-| Consultar a posse da chave.|   |
-| Transferir posse da chave|   |
-|  solicita a posse da chave|   |
+| Consultar a posse da chave.| Poderá consultar com quem está a chave fazendo a localização dela.  |
+| Transferir posse da chave|  O usuário que está na foto da chave poderá transferir para outro professor que solicitou a chave.|
+|  solicita a posse da chave| Ele poderá solicitar a chave e receberá a notificação se a chave  estiver com outra pessoa para fazer a transferência para si ou para o outro.|
 
