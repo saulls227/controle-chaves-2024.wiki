@@ -24,7 +24,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Caso de Uso|Descrição |
 |------------|----------|
 | Tirar a posse da chave | Fase um registro de entrada e saída da chave com data e hora fazendo.  |
-| Manter Chaves "CRUD"|   |
+| Manter Chaves "CRUD"|  Ele pode Create, Read, Update, Delete, e verifica com que esta a posse da chave |
 | Consultar a posse da chave.|   |
 | Transferir posse da chave|   |
 |  solicita a posse da chave|   |
