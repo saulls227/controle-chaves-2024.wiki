@@ -15,6 +15,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 |Ator| Descrição|
 |-----|---------|
+|  |   |
+|  |   |
+|  |   |
+|  |   |
+|  |   |
 |Vigilante| Ele ira cadastra e manter os dados do do usuário, ele poderá consultar os dados,fase cadastramento,liberação da posse da chave .|
 |Usuário| Ele pode registrar entrada e saída, Pode consultar seus dados, solicitar a chave.|
 |Servidor| Ele pode gerencia os dados dando a posse da chave, Transferi a posse da chave.|
