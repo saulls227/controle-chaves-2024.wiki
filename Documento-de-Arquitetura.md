@@ -29,3 +29,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Transferir posse da chave|  O usuário que está na posse da chave poderá transferir para outro usuário que solicitou a chave.|
 | Solicita a posse da chave| Ele poderá solicitar a chave e receberá a notificação se a chave  estiver com outra pessoa para fazer a transferência para si ou para o outro.|
 
+![saul19 08 2024 drawio](https://github.com/user-attachments/assets/89462ec7-7b09-47d5-89b7-2bef957955c8)
