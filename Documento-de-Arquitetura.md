@@ -37,3 +37,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 ## 3.2 Colaboração entre Classes
 . O objetivo deste tópico é apresenta as principais colaboração entre as classes para executa suas funções dentro do sistema.
 ## 3.2.1 cartão CRC
+
+![Captura de tela_20-8-2024_162746_docs google com](https://github.com/user-attachments/assets/1829735f-f5d5-43b2-890e-cfb9d6f7a099)
