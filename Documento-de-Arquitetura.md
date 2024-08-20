@@ -28,10 +28,12 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Consultar a posse da chave.| Poderá consultar com quem está a chave fazendo a localização dela.  |
 | Transferir posse da chave|  O usuário que está na posse da chave poderá transferir para outro usuário que solicitou a chave.|
 | Solicita a posse da chave| Ele poderá solicitar a chave e receberá a notificação se a chave  estiver com outra pessoa para fazer a transferência para si ou para o outro.|
-# 3.0 Visão Lógica
+# 3. Visão Lógica
 
 
 ![saul19 08 2024 drawio](https://github.com/user-attachments/assets/89462ec7-7b09-47d5-89b7-2bef957955c8)
 
-## 3.1 Classes
-## 3.2 Colaboracao
+## 3.1 Classe
+## 3.2 Colaboração entre Classes
+. O objetivo deste tópico é apresenta as principais colaboração entre as classes para executa suas funções dentro do sistema.
+## 3.2.1 cartão CRC
