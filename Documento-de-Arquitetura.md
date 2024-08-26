@@ -55,7 +55,7 @@ para um usuário.
 - Verifica se o chave (código)existe.
 - Criar objeto chave.
 - Verificar se a Chave está disponivel.
--  Verificar se o usuário tem autorização.
+- Verificar se o usuário tem autorização.
 - add data de entregada Chave.
 - Mudar a Chave para indisponivel.
 
@@ -63,4 +63,6 @@ para um usuário.
 **Responsabilidade**: Devolver() - Retirar a posse de uma chave
 para um usuário.
 
-- 
+- Cadastra o usuário da posse da chave.
+- Data e Hora da devilução da chave.
+- Mudar a chave para disponível.
