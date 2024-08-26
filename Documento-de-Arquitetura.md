@@ -51,9 +51,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 para um usuário.
 
 - Verifica se o usuário (matricula)existe.
-- Criar objeto usuário com a matricula repassada
+- Criar objeto usuário com a matricula repassada.
 - Verifica se o chave (código)existe.
-- Criar objeto chave
-- Verificar se a chave está disponivel
+- Criar objeto chave.
+- Verificar se a chave está disponivel.
 -  Verificar se o usuário tem autorização.
 
