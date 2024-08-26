@@ -58,3 +58,9 @@ para um usuário.
 -  Verificar se o usuário tem autorização.
 - add data de entregada Chave.
 - Mudar a Chave para indisponivel.
+
+
+**Responsabilidade**: Devolver() - Retirar a posse de uma chave
+para um usuário.
+
+- 
