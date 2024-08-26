@@ -54,6 +54,7 @@ para um usuário.
 - Criar objeto usuário com a matricula repassada.
 - Verifica se o chave (código)existe.
 - Criar objeto chave.
-- Verificar se a chave está disponivel.
+- Verificar se a Chave está disponivel.
 -  Verificar se o usuário tem autorização.
-
+- add data de entregada Chave.
+- Mudar a Chave para indisponivel.
