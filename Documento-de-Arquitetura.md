@@ -45,7 +45,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ![Captura de tela_20-8-2024_162746_docs google com](https://github.com/user-attachments/assets/1829735f-f5d5-43b2-890e-cfb9d6f7a099)
 
-###3.2.2 Lógica das Responsabilidades
-** Classes**: Posse
-** Responsabilidade**: cadastrar() - Cadastar a posse de uma chave
+### 3.2.2 Lógica das Responsabilidades
+**Classes**: Posse
+**Responsabilidade**: cadastrar() - Cadastar a posse de uma chave
 para um usuário.
