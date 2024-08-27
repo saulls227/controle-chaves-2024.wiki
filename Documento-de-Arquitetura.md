@@ -91,6 +91,6 @@ para um usuário.
 -
 
 **Responsabilidade**: notificacao()-Gerar notificação para todos os usuário que não devolveram as chaves.
--
+- Enviar uma mensagem ao usuário para a devolução da(s) chave(s).
 -
 -
