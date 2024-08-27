@@ -86,8 +86,8 @@ para um usuário.
 - Exibir os dados da chave que está de posse do usuário.
 
 **Responsabilidade**: emAberto()-Lidtar todas as chaves não devolvidas.
--
--
+- Filtrar  e verifica as posses que não tem data re hora de devolução registradas.
+- Verifica  e retorna as posses que estão em aberto.
 -
 
 **Responsabilidade**: notificacao()-Gerar notificação para todos os usuário que não devolveram as chaves.
