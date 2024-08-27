@@ -67,7 +67,7 @@ para um usuário.
 - Data e Hora da devilução da chave.
 - Mudar a chave para disponível.
 
-**Responsabilidade**: retirar() Retirar a posse de uma chave de um usuário.
+**Responsabilidade**: retirar()-Retirar a posse de uma chave de um usuário.
 
 - Verificar se a chave (código) existe.
 
@@ -75,7 +75,7 @@ para um usuário.
 
 - Mudar status do sistema (chave disponível).
 
-**Responsabilidade**: pesquisar() pesquisar a posse da chave.
+**Responsabilidade**: pesquisar()-pesquisar a posse da chave.
 
 - Se uma chave for informada, verificar se a chave existe.
 
@@ -85,3 +85,9 @@ para um usuário.
 
 - Exibir os dados da chave que está de posse do usuário.
 
+**Responsabilidade**: emAberto()-Lidtar todas as chaves não devolvidas.
+-
+-
+-
+
+**Responsabilidade**: notificacao()-Gerar notificação para todos os usuário que não devolveram as chaves.
