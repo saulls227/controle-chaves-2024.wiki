@@ -67,13 +67,25 @@ para um usuário.
 - Data e Hora da devilução da chave.
 - Mudar a chave para disponível.
 
-**Responsabilidade**: retirar() - Retirar a posse de uma chave de um usuário.
--Verificar se a chave (código) existe.
--Add data e hora da devolução da chave.
--Mudar status do sistema (chave disponível).
-**Responsabilidade**: pesquisar() - pesquisar a posse da chave.
--Se uma chave for informada, verificar se a chave existe.
--Exibir os dados de usuário que está com a chave.
--Caso contrário, se um usuário for informado, verificar se este usuário existe.
--Exibir os dados da chave que está de posse do usuário.
+**Responsabilidade**: retirar() 
+
+- Retirar a posse de uma chave de um usuário.
+
+- Verificar se a chave (código) existe.
+
+- Add data e hora da devolução da chave.
+
+- Mudar status do sistema (chave disponível).
+
+**Responsabilidade**: pesquisar() 
+
+- pesquisar a posse da chave.
+
+- Se uma chave for informada, verificar se a chave existe.
+
+- Exibir os dados de usuário que está com a chave.
+
+- Caso contrário, se um usuário for informado, verificar se este usuário existe.
+
+- Exibir os dados da chave que está de posse do usuário.
 
