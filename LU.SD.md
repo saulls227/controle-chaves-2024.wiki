@@ -84,21 +84,23 @@
 
 ### 4. Balanço Patrimonial
 
-*Ativo*
-- *Ativo Circulante*
-  - Caixa: 15.000,00
-  - Banco: 5.000,00
-  - Mercadorias: 10.000,00
-- *Ativo Não Circulante*
-  - Equipamento: 5.000,00
-  - Veículo: 40.000,00
-- *Total do Ativo: 75.000,00*
+|*Ativo*|
+|-----|
+|- *Ativo Circulante*|
+|- Caixa: 15.000,00|
+| - Banco: 5.000,00| 
+| - Mercadorias: 10.000,00| 
+|- *Ativo Não Circulante*| 
+| - Equipamento: 5.000,00|
+| - Veículo: 40.000,00|
+|- *Total do Ativo: 75.000,00*|
 
-*Passivo*
-- *Passivo Circulante*
-  - Fornecedores: 5.000,00
-- *Passivo Não Circulante*
-  - Financiamento a Pagar: 40.000,00
-- *Patrimônio Líquido*
-  - Capital Social: 30.000,00
-- *Total do Passivo: 75.000,00*
+|*Passivo*|
+|-------|
+|- *Passivo Circulante*|
+|- Fornecedores: 5.000,00|
+|- *Passivo Não Circulante*|
+| - Financiamento a Pagar: 40.000,00|
+|- *Patrimônio Líquido*|
+|- Capital Social: 30.000,00|
+|- *Total do Passivo: 75.000,00*|
